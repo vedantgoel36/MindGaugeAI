@@ -1,0 +1,8 @@
+# The model was saved with scikit-learn 1.6.1. Other versions can fail to load it.
+scikit-learn==1.6.1
+numpy>=2.0
+pandas
+joblib
+pydantic>=2
+fastapi
+uvicorn
